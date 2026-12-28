@@ -1,18 +1,18 @@
 {
-  "trained_at": "2026-12-27T06:11:07",
-  "rows": 1649,
-  "test_rows": 330,
+  "trained_at": "2026-12-28T07:06:57",
+  "rows": 1645,
+  "test_rows": 329,
   "best": "Linear Regression (ridge)",
   "results": {
     "Linear Regression (ridge)": {
-      "MAE_rupees": 1741038,
-      "MAPE_pct": 7.6,
-      "R2": 0.941
+      "MAE_rupees": 1628588,
+      "MAPE_pct": 7.28,
+      "R2": 0.949
     },
     "Random Forest": {
-      "MAE_rupees": 2224585,
-      "MAPE_pct": 10.25,
-      "R2": 0.923
+      "MAE_rupees": 2063981,
+      "MAPE_pct": 9.73,
+      "R2": 0.933
     }
   }
 }
